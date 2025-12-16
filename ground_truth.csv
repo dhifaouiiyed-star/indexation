@@ -1,0 +1,48 @@
+query,document_id,relevance
+intelligence artificielle apprentissage,doc001,1
+intelligence artificielle apprentissage,doc002,1
+intelligence artificielle apprentissage,doc003,1
+intelligence artificielle apprentissage,doc008,1
+intelligence artificielle apprentissage,doc010,1
+intelligence artificielle apprentissage,doc005,0
+intelligence artificielle apprentissage,doc011,0
+histoire guerre mondiale,doc011,1
+histoire guerre mondiale,doc012,1
+histoire guerre mondiale,doc013,1
+histoire guerre mondiale,doc014,1
+histoire guerre mondiale,doc001,0
+histoire guerre mondiale,doc020,0
+univers espace galaxie,doc047,1
+univers espace galaxie,doc048,1
+univers espace galaxie,doc049,1
+univers espace galaxie,doc050,1
+univers espace galaxie,doc051,1
+univers espace galaxie,doc001,0
+univers espace galaxie,doc011,0
+philosophie pensée,doc024,1
+philosophie pensée,doc025,1
+philosophie pensée,doc026,1
+philosophie pensée,doc027,1
+philosophie pensée,doc028,1
+philosophie pensée,doc030,1
+philosophie pensée,doc001,0
+philosophie pensée,doc019,0
+art peinture renaissance,doc031,1
+art peinture renaissance,doc032,1
+art peinture renaissance,doc033,1
+art peinture renaissance,doc034,1
+art peinture renaissance,doc014,1
+art peinture renaissance,doc001,0
+art peinture renaissance,doc047,0
+changement climatique environnement,doc043,1
+changement climatique environnement,doc044,1
+changement climatique environnement,doc045,1
+changement climatique environnement,doc046,1
+changement climatique environnement,doc001,0
+changement climatique environnement,doc011,0
+médecine santé vaccin,doc053,1
+médecine santé vaccin,doc054,1
+médecine santé vaccin,doc055,1
+médecine santé vaccin,doc056,1
+médecine santé vaccin,doc001,0
+médecine santé vaccin,doc047,0
