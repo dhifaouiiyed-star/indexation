@@ -30,6 +30,7 @@ project/
 ├── indexer.py              # Prétraitement et indexation
 ├── search_engine.py        # Moteurs de recherche
 ├── main.py                 # Interface CLI
+├── app.py                  # Interface Web Streamlit ⭐ BONUS
 ├── evaluator.py            # Évaluation
 ├── ground_truth.csv        # Jugements de pertinence
 ├── requirements.txt        # Dépendances
@@ -192,6 +193,33 @@ Résultats trouvés: 10
 🔗 Source: https://fr.wikipedia.org/wiki/Intelligence_artificielle
 📝 Extrait: L'intelligence artificielle (IA) est un ensemble de théories...
 ```
+
+### 3b. Interface Web Streamlit ⭐ BONUS
+
+```bash
+streamlit run app.py
+```
+
+**Interface Web Moderne avec:**
+- 🎨 Design moderne avec gradients et cartes
+- 🔍 Barre de recherche interactive
+- ⚙️ Sélection du modèle (TF-IDF/BM25)
+- 📊 Statistiques du corpus
+- 📈 Slider pour nombre de résultats (5-50)
+- ⏱️ Temps de recherche affiché
+- 📋 Tableau récapitulatif exportable
+- 🎯 Cartes de résultats avec extraits
+
+**L'interface s'ouvre automatiquement dans votre navigateur** (généralement http://localhost:8501)
+
+**Fonctionnalités:**
+- Recherche en temps réel
+- Comparaison visuelle des modèles
+- Statistiques détaillées
+- Export des résultats
+- Interface responsive
+
+**Captures disponibles dans la documentation.**
 
 ### 4. Évaluation
 
